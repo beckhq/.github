@@ -17,12 +17,12 @@
 | ID | Instrument | Status | Description | Install / Link |
 | :--- | :--- | :--- | :--- | :--- |
 | `OSS-01` | **[Caisson](https://github.com/beckhq/caisson)** | `v0.2.1` · Live | Native Rust CLI for daemon-shielded sibling APFS developer workspaces, Copy-on-Write git worktree hydration, and O(1) teardown on macOS. | `brew install beckhq/tap/caisson` |
-| `OSS-02` | **Switchgear** | Coming Soon | Single-binary Rust LLM traffic router, dynamic quota-pacing scheduler, prompt-cache protector, and Active/Standby HA fleet console. | Public release queued |
+| `OSS-02` | **[Switchgear](https://github.com/beckhq/switchgear)** | `v0.2.0` · Live | Single-binary Rust LLM traffic router, dynamic quota-pacing scheduler, prompt-cache protector, and Active/Standby HA fleet console. | `brew install beckhq/tap/switchgear` |
 | `TAP` | **[homebrew-tap](https://github.com/beckhq/homebrew-tap)** | Live | Official Homebrew tap distributing Beck Labs CLI tools. | `brew tap beckhq/tap` |
 
 ```bash
 brew install beckhq/tap/caisson
-caisson doctor
+brew install beckhq/tap/switchgear
 ```
 
 ---
