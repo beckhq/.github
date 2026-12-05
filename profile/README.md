@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="Beck Labs — Independent Software R&amp;D Studio" src="./assets/banner-light.svg" width="100%" />
+      <img alt="Beck Labs: Independent Software R&amp;D Studio" src="./assets/banner-light.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -16,13 +16,17 @@
 
 | ID | Instrument | Status | Description | Install / Link |
 | :--- | :--- | :--- | :--- | :--- |
-| `OSS-01` | **[Caisson](https://github.com/beckhq/caisson)** | `v0.2.1` · Live | Native Rust CLI for daemon-shielded sibling APFS developer workspaces, Copy-on-Write git worktree hydration, and O(1) teardown on macOS. | `brew install beckhq/tap/caisson` |
-| `OSS-02` | **[Switchgear](https://github.com/beckhq/switchgear)** | `v0.2.1` · Live | Single-binary Rust LLM traffic router, dynamic quota-pacing scheduler, prompt-cache protector, and Active/Standby HA fleet console. | `brew install beckhq/tap/switchgear` · [Linux repos](https://pkg.becklabs.dev/index.html) |
+| `OSS-01` | **[Caisson](https://github.com/beckhq/caisson)** | Live ([Releases](https://github.com/beckhq/caisson/releases/latest)) | Native Rust CLI for daemon-shielded sibling APFS developer workspaces, Copy-on-Write git worktree hydration, and O(1) teardown on macOS. | `brew install beckhq/tap/caisson` |
+| `OSS-02` | **[Switchgear](https://github.com/beckhq/switchgear)** | Live ([Releases](https://github.com/beckhq/switchgear/releases/latest)) | Single-binary Rust LLM traffic router, dynamic quota-pacing scheduler, prompt-cache protector, and Active/Standby HA fleet console. | `brew install beckhq/tap/switchgear` · [Linux repos](https://pkg.becklabs.dev/index.html) |
 | `TAP` | **[homebrew-tap](https://github.com/beckhq/homebrew-tap)** | Live | Official Homebrew tap distributing Beck Labs CLI tools. | `brew tap beckhq/tap` |
 
 ```bash
+# macOS / Linux via Homebrew
 brew install beckhq/tap/caisson
 brew install beckhq/tap/switchgear
+
+# Linux native signed repos (pacman / apt / dnf)
+curl -fsSL https://pkg.becklabs.dev/setup-repo.sh | sudo sh -s -- switchgear
 ```
 
 ---
